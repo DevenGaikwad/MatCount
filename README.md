@@ -158,10 +158,8 @@ Follow [OFFLINE_SETUP_WINDOWS.md](OFFLINE_SETUP_WINDOWS.md) for the complete ord
 
 ## Academic project and team
 
-| Student (ascending PRN) | PRN |
-|---|---:|
-| Aaryan Sachin Anand | 1022411049 |
-| Deven Sachin Gaikwad | 1022411052 |
+- Aaryan Sachin Anand
+- Deven Sachin Gaikwad
 
 Guide: **Dr. Rupali Chopade** · Head of School: **Dr. Prachi Joshi**. Academic context is attribution, not institutional endorsement. Repository ownership/collaboration details remain in [AUTHORS.md](AUTHORS.md) and [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
