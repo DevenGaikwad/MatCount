@@ -18,6 +18,8 @@ The repository owner confirmed completion of the faculty demonstration and acade
 
 ### Evidence and release status
 
+[Academic project report (PDF)](docs/reports/matcount-sems-dbms-project-report.pdf). Public technical edition of the DBMS mini project report, including the schema, academic SQL exercises and dated demonstration evidence.
+
 The supplied Windows evidence shows a healthy `sems_db`, four-role workflows, persisted faculty review and **all listed laptop acceptance gates PASS**. The independent 11 October review passed **151 Python tests including MySQL integration** and **10 frontend tests**, type checking, lint, tooling compatibility and production build. The npm gate reports zero runtime findings and the existing exact development-only exception. See [dated review and limits](docs/FACULTY_PROGRESS_REVIEW_2026-10-11.md).
 
 The published **v2.0.0-rc.2 archive/tag remains immutable**. This development revision includes the reviewed MySQL CHECK/FK build correction, CHECK regression correction, `source-map-js` 1.2.2 lock update and an explicit quantity-based Reports summary. Laptop evidence is from the privately corrected installation; it does not claim that an unchanged RC2 fresh build had no defect. The evidence in this paragraph describes the 11 October review. Current owner-reported academic completion is recorded above; institutional signatures and plagiarism certification are not independently established by this code review.
@@ -67,7 +69,7 @@ Node.js and the browser do not connect directly to MySQL. Workbench is an indepe
 |---|---|
 | Database | MySQL Community Server 8.4.11, InnoDB, utf8mb4 |
 | Backend | Python 3.12, FastAPI, Uvicorn, SQLAlchemy 2.x, PyMySQL |
-| Browser interface | Next.js 16.4.3, React 19.3.0, TypeScript 6.0.3, Tailwind 4.3.3 |
+| Browser interface | Next.js 16.4.6, React 19.3.0, TypeScript 6.0.3, Tailwind 4.3.3 |
 | Toolchain | Node.js 24.19.0, npm 11.9.0; locked dependencies |
 | Authentication | bcrypt hashes in private local configuration; process-local opaque sessions |
 | Verification | pytest, API tests, isolated MySQL integration, Vitest, tsc, ESLint and audit gate |
@@ -156,10 +158,8 @@ Follow [OFFLINE_SETUP_WINDOWS.md](OFFLINE_SETUP_WINDOWS.md) for the complete ord
 
 ## Academic project and team
 
-| Student (ascending PRN) | PRN |
-|---|---:|
-| Aaryan Sachin Anand | 1022411049 |
-| Deven Sachin Gaikwad | 1022411052 |
+- Aaryan Sachin Anand
+- Deven Sachin Gaikwad
 
 Guide: **Dr. Rupali Chopade** · Head of School: **Dr. Prachi Joshi**. Academic context is attribution, not institutional endorsement. Repository ownership/collaboration details remain in [AUTHORS.md](AUTHORS.md) and [CONTRIBUTORS.md](CONTRIBUTORS.md).
 

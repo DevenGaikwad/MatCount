@@ -30,7 +30,7 @@ Current source includes the [26 October security remediation](docs/SECURITY_REME
 
 | Package | Pinned version |
 |---|---|
-| next | 16.4.3 |
+| next | 16.4.6 |
 | react | 19.3.0 |
 | react-dom | 19.3.0 |
 | @eslint/compat | 2.1.1 |
@@ -38,20 +38,20 @@ Current source includes the [26 October security remediation](docs/SECURITY_REME
 | @types/node | 24.13.3 |
 | @types/react | 19.3.0 |
 | @types/react-dom | 19.3.0 |
-| eslint | 10.11.0 |
-| eslint-config-next | 16.4.3 |
+| eslint | 10.17.0 |
+| eslint-config-next | 16.4.6 |
 | tailwindcss | 4.3.3 |
 | typescript | 6.0.3 |
 | vitest | 5.0.3 |
-| sharp (transitive runtime) | 0.35.5 |
-| vite (transitive development) | 8.3.5 |
+| sharp (transitive runtime) | 0.35.6 |
+| vite (transitive development) | 8.4.6 |
 | zod (transitive development) | 4.6.7 |
 
 ## Selection and remaining boundaries
 
-Next.js and eslint-config-next 16.4.3 address the reviewed October security advisories; sharp remains the stable 0.35.5. React and React DOM are both 19.3.0. Vitest 5.0.3 and TypeScript 6.0.3 passed the configured checks. The TS 7 update is excluded because typescript-eslint rejects it.
+Next.js and eslint-config-next 16.4.6 supersede the October patches. The 30 December 2026 review also refreshes sharp to 0.35.6, semver to patched 6.3.2/7.8.6, and the compatible ESLint/TypeScript-ESLint, cross-spawn, minimatch and Vite dependency chain. The unchanged audit gate reports zero runtime and zero full-graph findings on the regenerated lock. React and React DOM are both 19.3.0. Vitest 5.0.3 and TypeScript 6.0.3 passed the configured checks. The TS 7 update is excluded because typescript-eslint rejects it.
 
-ESLint 10.11.0 runs the existing Next/React/accessibility rules through the officially maintained `@eslint/compat` 2.1.1 adapter. All 113 existing configured rules retain their severity, and negative probes detect react/display-name, jsx-a11y/alt-text and @next/next/no-img-element. Native peer-range warnings from legacy React/import/accessibility plugins remain visible; this is adapter-based compatibility, not a claim of native plugin ESLint 10 support. No lint rule or gate was disabled.
+ESLint 10.17.0 runs the existing Next/React/accessibility rules through the officially maintained `@eslint/compat` 2.1.1 adapter. All 113 existing configured rules retain their severity, and negative probes detect react/display-name, jsx-a11y/alt-text and @next/next/no-img-element. Native peer-range warnings from legacy React/import/accessibility plugins remain visible; this is adapter-based compatibility, not a claim of native plugin ESLint 10 support. No lint rule or gate was disabled.
 
 SQLAlchemy remains on supported 2.0 maintenance (2.0.54); the 2.1 migration is deferred pending live MySQL acceptance. PyMySQL is frozen at 1.2.3 to retain the upstream 1.2.1 security fix, which must not be discarded by downgrading. pandas remains 2.3.3 until report/CSV/fallback migration acceptance for pandas 3.
 
