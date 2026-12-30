@@ -69,7 +69,7 @@ Node.js and the browser do not connect directly to MySQL. Workbench is an indepe
 |---|---|
 | Database | MySQL Community Server 8.4.11, InnoDB, utf8mb4 |
 | Backend | Python 3.12, FastAPI, Uvicorn, SQLAlchemy 2.x, PyMySQL |
-| Browser interface | Next.js 16.4.3, React 19.3.0, TypeScript 6.0.3, Tailwind 4.3.3 |
+| Browser interface | Next.js 16.4.6, React 19.3.0, TypeScript 6.0.3, Tailwind 4.3.3 |
 | Toolchain | Node.js 24.19.0, npm 11.9.0; locked dependencies |
 | Authentication | bcrypt hashes in private local configuration; process-local opaque sessions |
 | Verification | pytest, API tests, isolated MySQL integration, Vitest, tsc, ESLint and audit gate |
